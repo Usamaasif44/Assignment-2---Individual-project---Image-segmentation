@@ -1,0 +1,19 @@
+Prompts used for the Gemini test images, one per image.
+
+01.png: Single realistic photograph of a bright minimalist white gallery room containing one oversized vintage wooden grandfather clock standing alone in the centre of the polished oak floor, no text, captions, borders, or watermarks.
+02.png: Single realistic photograph of a bustling outdoor flea market on a sunny morning packed with dozens of shoppers browsing stalls covered in small antique alarm clocks, stacked wooden dining chairs, and a silver hatchback car parked tightly along the back curb, no text, captions, borders, or watermarks.
+03.png: Single realistic photograph of a single bright yellow compact sedan car parked alone in the middle of a vast empty concrete airfield under an overcast sky, no text, captions, borders, or watermarks.
+04.png: Single realistic photograph inside a crowded railway station concourse at rush hour with commuters standing and sitting on rows of metal waiting chairs beneath a large round station clock hanging from the steel rafters, with a dark blue saloon car visible through the glass entrance doors, no text, captions, borders, or watermarks.
+05.png: Single realistic photograph of an unusual upside-down wooden armchair suspended by thick ropes from the ceiling rafters of a sunlit carpenter workshop, a craftsman standing below adjusting a brass pendulum wall clock on the brick wall, no text, captions, borders, or watermarks.
+06.png: Single realistic photograph taken from a steep overhead bird's-eye view looking straight down onto a narrow courtyard where a red estate car is parked sideways next to four mismatched folding chairs, two mechanics inspecting the bonnet, and a round garden clock lying flat on the paving stones, no text, captions, borders, or watermarks.
+07.png: Single hand-drawn Sunday comic-strip style ink and flat-colour cartoon illustration of a chaotic living room packed with five playful guests sitting on colourful armchairs, three cuckoo clocks mounted at different heights on the wallpaper, and a green coupe car visible through the wide bay window, no text, speech bubbles, panels, borders, or watermarks.
+08.png: Single bold flat-colour woodblock print painting with crisp carved outlines showing a quiet harbour promenade with one solitary fisherman seated on a wooden chair beside a small round brass ship clock mounted on a post, and a white hatchback car parked on the distant quay, no text, captions, borders, or watermarks.
+09.png: Single vibrant pastel chalk drawing on textured grey paper showing a busy pavement cafe terrace crowded with diners in wooden bistro chairs, a tiny wall clock on the stone facade behind them, and two compact saloon cars passing along the cobbled street, no text, captions, borders, or watermarks.
+10.png: Single geometric stained-glass mosaic artwork with dark lead lines depicting a surreal floating vintage car tilted diagonally above a stack of three chairs, a human silhouette standing to one side, and a large round clock face glowing in the upper corner, no text, captions, borders, or watermarks.
+
+Notes on what each image shows where it differs from its prompt:
+Image 02: the silver hatchback is parked directly behind the central stalls, not along the back curb, and further cars and vans stand in the upper left background.
+Image 05: the suspended upside-down chair is a straight-backed dining chair, not an armchair.
+Image 06: about seven folding chairs stand around the courtyard, in two groups, instead of four.
+Image 07: there are four armchairs for the five guests; three guests sit in armchairs, one leans over the red armchair and one sits on the floor.
+Image 10: the artwork is photographed as a framed glass panel with strips of blurred background at the left and right edges; the car rests on top of the chair stack and the clock face is in the upper left corner.
